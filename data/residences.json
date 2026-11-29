@@ -182,24 +182,23 @@
         {
           "name_fr": "F3 de 94 m² a 115m²",
           "name_ar": "F3 بمساحة تتراوح بين 94 و115 م²",
-          "count_fr": "3",
-          "count_ar": "3",
+          "count_fr": "2",
+          "count_ar": "2",
           "confirmed": true,
           "detail_text_fr": "Disponible",
           "detail_text_ar": "متاح",
           "detail_images": [
-            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/orea/dispo/0/1792050098104-whatsapp-image-2026-10-14-at-3.57.44-pm-1-iTVCXPCtUuj4pTYdGw3HZP4ER0ayrA.jpg",
             "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/orea/dispo/0/1793001953320-oneread_20261018_1020-4.jpg-2p5GAzEmh10E49pRca4yjhS5Nhi0oE.jpg",
             "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/orea/dispo/0/1793868189293-walid-RiBKX7F5mDpKjzuSAmHlf5OT2y3WaT.jpg"
           ]
         },
         {
-          "name_fr": "F4 de 135m² - attique",
-          "name_ar": "F4 بمساحة 135 م² – أتيك",
-          "count_fr": "0",
-          "count_ar": "0",
-          "detail_text_fr": "",
-          "detail_text_ar": "",
+          "name_fr": "F6 de 216 m² - attique",
+          "name_ar": "F6 بمساحة 216 م² – أتيك",
+          "count_fr": "6",
+          "count_ar": "1",
+          "detail_text_fr": "Disponible",
+          "detail_text_ar": "متاح",
           "detail_images": []
         }
       ],
