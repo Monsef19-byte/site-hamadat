@@ -3626,13 +3626,11 @@
         {
           "name_fr": "Bureau 60 m²",
           "name_ar": "مكتب 60 م²",
-          "count_fr": "5",
-          "count_ar": "5",
+          "count_fr": "2",
+          "count_ar": "2",
           "detail_text_fr": "Espace prêt à l’exploitation comprenant une réception, une salle d’attente, deux bureaux, une kitchenette et des sanitaires. Climatisation intégrée, internet et téléphone. Acte notarié et livret foncier.",
           "detail_text_ar": "مساحة جاهزة للاستغلال تضم مكتب استقبال وقاعة انتظار ومكتبين ومطبخاً صغيراً ودورة مياه. تكييف مدمج، إنترنت وهاتف. عقد موثق ودفتر",
-          "detail_images": [
-            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/locaux-commerciaux/dispo/0/1793789608899-brochure-moderne-de-bureaux-a-said-hamdine-0LrbSD3FnjByO8NmLB234al8JZe5Pg.jpg"
-          ]
+          "detail_images": []
         }
       ],
       "note_fr": "Disponibilité limitée. Réservez votre visite dès maintenant.",
