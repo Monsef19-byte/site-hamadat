@@ -1221,7 +1221,7 @@
     "id": "les-hirondelles",
     "category": "livre",
     "name": "Les Hirondelles",
-    "name_ar": "الحرونديل",
+    "name_ar": "ليزيرونديل",
     "tagline_fr": "Livrée en 2022 — finitions en marbre italien",
     "tagline_ar": "عنوانٌ للرقي... ومساحاتٌ صُممت للتميز",
     "location_fr": "Cité 11 Décembre, Dely Brahim",
@@ -1382,11 +1382,38 @@
       }
     ],
     "dispo": {
-      "intro_fr": "Nous vous informons que tous les appartements de cette résidence ont été vendus. Aucun logement n’est actuellement disponible à la vente.",
-      "intro_ar": "نعلمكم أن جميع شقق هذه الإقامة قد تم بيعها بالكامل، ولا تتوفر حاليًا أي شقق للبيع",
-      "typologies": [],
-      "note_fr": "Détail des disponibilités à venir — revenez bientôt ou contactez-nous directement.",
-      "note_ar": "تفاصيل التوفر قريبًا — عودوا لاحقًا أو تواصلوا معنا مباشرة."
+      "intro_fr": "Une dernière opportunité au sein de la résidence Les Hirondelles : un duplex F8 d’exception, disponible à la vente.",
+      "intro_ar": "فرصة أخيرة للإقامة في ليزيرونديل، دوبلكس F8 استثنائي متاح للبيع.",
+      "typologies": [
+        {
+          "name_fr": "Duplex F8",
+          "name_ar": "دوبلكس F8",
+          "count_fr": "1",
+          "count_ar": "1",
+          "detail_text_fr": "Duplex F8 de 114 m² en attique, entièrement meublé, offrant des prestations haut de gamme : cuisine équipée, terrasse, hammam privatif, finitions en marbre et deux places de stationnement. Un espace de vie exclusif alliant élégance, confort et intimité.",
+          "detail_text_ar": "دوبلكس F8 بمساحة 114 م² في الطابق الأخير، مؤثث بالكامل، يتميز بتجهيزات راقية تشمل مطبخًا مجهزًا، وتراسًا، وحمامًا بخاريًا خاصًا، وتشطيبات فاخرة بالرخام، بالإضافة إلى مكانين لركن السيارات. فضاء سكني استثنائي يجمع بين الأناقة والراحة والخصوصية.",
+          "detail_images": [
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203719842-2-fiche-technique-duplex-414m-WlNo3LPsZg31HKDh0enKNgcPd333zK.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203769738-3d727768-0c86-4431-ad5e-87d5a866a508-F5rAJ6LsyLHuJ09xEyMxI9VIdNRxyk.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203774078-4b9b8d05-5b89-46ed-b159-a707ce0e2d5b-1VZP94itFQZHCCVL4ExAEypHO0BpfO.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203777735-8b8aa15b-d71b-49fa-be11-aea589e4a0df-Kmel4MuLw0SWGHe6qbJjycdAoFEf4C.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203781605-35b0c852-1201-40e0-95a2-1d33ebafddfb-mj3tUAxRT8YYD86303TF5v7qVocvhs.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203785900-81bac3b9-d283-46d7-86c9-e2efa8d88514-2ycjdpsglyoQENDctLcfi1Jluf4gyh.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203791037-500ef804-bf24-460a-b5e8-a561d241ae3b-0hUmzQnoV11Sr3ykYcc76jkTp2KKjx.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203796803-ebdcf56d-1cac-4e60-9b35-daf1eb32d1b9-zneJkL7KHznwqblFUnmbRO4fm5EyDl.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203802820-b71eddf0-cb15-481a-a97f-a923d949f185-tjTEkEz8zLaYoKkW5jKLb291AwgeVS.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203807444-9843c5c9-0c4c-4898-ac10-68e4e0709349-N364WINvp7nMmjautKJNfHAI5zHtV1.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203812549-a9f971b7-9300-4351-873f-bf39ab32434c-uw9ed7YUqCMAjZiCTFYLoSuTh65fgv.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203817535-salle-de-bains-moderne-en-marbre-et-lumiere-douce-ME4oD90ibZk8HWTEpI5Hv1QLCBz7At.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203821794-telechargement-2-nzR4RIMyKIZmoQXjXQKjvCNChPOGTP.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203827904-image-chatgpt-5-nov.-2026-11_57_25-8-aUz9ffwvGtKGRbMDlThjks72DM8Kbx.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203831958-image-chatgpt-5-nov.-2026-11_57_26-9-reStO02CjbcICnR9qwNZFTChMwztel.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/les-hirondelles/dispo/0/1796203849536-image-chatgpt-5-nov.-2026-11_57_27-10-ioum1fcO730852Sa0fNXoYlQp8dQV3.jpg"
+          ]
+        }
+      ],
+      "note_fr": "Pour plus d’informations sur ce duplex ou pour organiser une visite privée, contactez notre équipe commerciale.",
+      "note_ar": "لمزيد من المعلومات حول هذا الدوبلكس أو لحجز موعد زيارة خاصة، تواصلوا مع فريقنا التجاري."
     },
     "why_location_fr": "Un emplacement pensé pour votre bien-être\n\nVivre dans un environnement paisible sans renoncer aux avantages de la vie urbaine, c’est tout le charme de cette adresse.\n\nImplantée dans un secteur résidentiel recherché, la résidence profite d’une situation idéale, à proximité des services essentiels et des principales commodités, tout en offrant un cadre intime et préservé.\n\n**Le privilège d’une vie sereine, à quelques pas de l’essentiel.**",
     "why_location_ar": "موقع يجمع بين الراحة وجودة الحياة\n\nالاستمتاع بالهدوء دون الابتعاد عن حيوية المدينة، هو ما يمنح هذا الموقع طابعه المميز.\n\nتقع الإقامة في حي سكني مرغوب، يتميز بموقع استراتيجي يضمن القرب من مختلف المرافق والخدمات الضرورية، مع الحفاظ على أجواء هادئة وخصوصية تمنح السكان راحة يومية.\n\n**هدوء السكن، وراحة القرب من كل ما تحتاجه.**",
