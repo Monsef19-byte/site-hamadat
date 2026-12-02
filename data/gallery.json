@@ -4,7 +4,63 @@
   "section_title_ar": "معرض الصور",
   "section_text_fr": "L'ensemble de nos résidences en images — extérieurs, intérieurs et détails de finition.",
   "section_text_ar": "جميع إقاماتنا بالصور — الواجهات والديكورات الداخلية وتفاصيل التشطيبات.",
-  "items": [],
+  "items": [
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201945664-81bac3b9-d283-46d7-86c9-e2efa8d88514-63A4kaXR3EhvSq1fOj21EcctezLVK1.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201950711-4b9b8d05-5b89-46ed-b159-a707ce0e2d5b-lG9OrYVHoOFTD56WbJym7xpadv70qL.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201956354-35b0c852-1201-40e0-95a2-1d33ebafddfb-NJqsxrFoPX1rL03vZ0nCZe4MVpkn0J.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201963779-9843c5c9-0c4c-4898-ac10-68e4e0709349-HTQ0g2AUOACHXfXIoMkzmAbDSAre2w.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201969007-a9f971b7-9300-4351-873f-bf39ab32434c-7zJFjV79acLstQCMyXYM18TyL0lHne.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201974367-b71eddf0-cb15-481a-a97f-a923d949f185-TSR4dp1nJym6FdIy91aXpqKD3B4LSk.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796201986962-500ef804-bf24-460a-b5e8-a561d241ae3b-RjGUTS9sHJry9F27PsGU4wywvqd1zx.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796202014117-image-chatgpt-5-nov.-2026-11_57_25-8-sxvxfsZh24BTZszC2aL0Lk3iI3a9sp.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796202021411-image-chatgpt-5-nov.-2026-11_57_26-9-nQs3yLilBmO32SQ5cppMhuxFMvtU4l.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796202027109-miroir-led-dans-salle-de-bains-luxueuse-3JjUbfnK5unoNl6FPhNnyqdq27iBCB.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    },
+    {
+      "asset": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/catalogue/1796202032489-bd256a41-e9b3-4207-ad5a-7f19ab9c111c-WDcJgZ7MPoC78jKDpeymssOFf6TfDj.jpg",
+      "caption_fr": "",
+      "caption_ar": ""
+    }
+  ],
   "excluded": [
     "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/opportunites/1791283862187-chatgpt-image-19-juil.-2026-09_04_14-QqaZ13TRBmQhMCAIVWvG6iOoJmjg7d.jpg",
     "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/home-carousel/libre-x5677s/1794231100130-chatgpt-image-4-juil.-2026-09_43_53-u2kBRug7lGhsmDvAkYH5r7RtIj7V3o.jpg",
