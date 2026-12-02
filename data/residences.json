@@ -3375,7 +3375,12 @@
           "count_ar": "5",
           "detail_text_fr": "",
           "detail_text_ar": "",
-          "detail_images": []
+          "detail_images": [
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/christina/dispo/1/1796216975540-whatsapp-image-2026-12-02-at-12.09.20-pm-D0YiFeCBskaFkznY1QGvQokZbS3hjZ.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/christina/dispo/1/1796217003756-f3-86-terrasse.jpg-2-c0AGuHte4adW80RxMrl6Wn9biEiRet.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/christina/dispo/1/1796217011780-f3-87-terrasse.jpg-2-C0F24L5KtcrZem2kFyxq4wmDSfjCHi.jpg",
+            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/christina/dispo/1/1796217031672-whatsapp-image-2026-12-02-at-12.09.17-pm-1-KDN0T4JgCSythuDjwnysudULSnOb5G.jpg"
+          ]
         },
         {
           "name_fr": "F4 Loft",
