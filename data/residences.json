@@ -504,14 +504,13 @@
         {
           "name_fr": "F3 de 78 à 100 m²",
           "name_ar": "F3 من 78 م² إلى 100 م²",
-          "count_fr": "4",
-          "count_ar": "4",
+          "count_fr": "3",
+          "count_ar": "3",
           "confirmed": true,
           "detail_text_fr": "Disponible maintenant",
           "detail_text_ar": "متاح الآن",
           "detail_images": [
             "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/dahlia/dispo/0/1792057641481-whatsapp-image-2026-10-15-at-10.25.50-am-P84OmzTFWnyG2kaSf9cdHshHpAQh07.jpg",
-            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/dahlia/dispo/0/1792058360163-whatsapp-image-2026-10-15-at-10.27.00-am-x9xzOhpU36MFYXa9Q8pRTrXIuFJg7a.jpg",
             "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/dahlia/dispo/0/1793002946899-capture-d-ecran-2026-10-26-092212-AJDIR0DmaLmTwYXAXcsyhftGUXze9e.jpg",
             "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/dahlia/dispo/0/1793002952102-capture-d-ecran-2026-10-26-092129-h1I0Mug3IWDkYfmtl5bewu1yDMbnvI.jpg"
           ]
@@ -519,8 +518,8 @@
         {
           "name_fr": "F4 de 110m² à 136m²",
           "name_ar": "F4 من 110 م² إلى 136 م²",
-          "count_fr": "6",
-          "count_ar": "6",
+          "count_fr": "5",
+          "count_ar": "5",
           "confirmed": true,
           "detail_text_fr": "Disponible maintenant",
           "detail_text_ar": "متاح الآن",
