@@ -3037,15 +3037,15 @@
     "location_fr": "Said Hamdine, Alger",
     "location_ar": "سعيد حمدين، الجزائر العاصمة",
     "google_maps": "https://maps.app.goo.gl/auuf4RfsT5djsTgw9",
-    "status_fr": "8 appartements disponibles",
-    "status_ar": "8 شقق متاحة",
+    "status_fr": "2 appartements disponibles",
+    "status_ar": "2 شقق متاحة",
     "description_fr": "Au cœur de Saïd Hamdine, Villa OLIVIA séduit par sa façade néoclassique d'une grande noblesse. Cette résidence confidentielle réunit huit appartements : six F4 et deux duplex aux volumes soignés, où chaque détail a été pensé pour allier raffinement et confort. Le marbre naturel Crema Marfil et le parquet naturel y composent des intérieurs chaleureux et intemporels, au sein d'une adresse qui conjugue prestige et art de vivre à Alger.",
     "description_ar": "في قلب سعيد حمدين، في حي بئر مراد رايس الراقي، تأسر فيلا أوليفيا الأنظار بواجهتها النيوكلاسيكية الشامخة. تضم هذه الإقامة الحصرية ثماني شقق: ست شقق من نوع F4 وشقتان دوبلكس، بمساحات مدروسة صُمم فيها كل تفصيل ليجمع بين الرقي والراحة. ويمنح الرخام الطبيعي كريما مارفيل والباركيه الطبيعي المكان أجواءً دافئة وخالدة، في عنوان يجمع بين الهيبة وفن العيش في الجزائر العاصمة.",
     "why_location_fr": "Le choix de Saïd Hamdine s’est imposé naturellement. Situé a Bir Mourad Raïs, à deux pas de Hydra, ce quartier résidentiel recherché offre un cadre calme, sécurisé et verdoyant. Sa position centrale permet un accès rapide aux grands axes routiers, aux pôles d’affaires, aux commerces et aux écoles. C’est une adresse discrète et prisée, gage de qualité de vie et de valeur durable.",
     "why_location_ar": "جاء اختيار سعيد حمدين عن قناعة. فهذا الحي السكني المرغوب، الواقع في بئر مراد رايس وعلى بُعد خطوات من حيدرة، يوفّر إطاراً هادئاً وآمناً وأخضر. ويتيح موقعه المركزي وصولاً سريعاً إلى الطرق الرئيسية ومراكز الأعمال والمحلات والمدارس. إنه عنوان راقٍ ومميّز يضمن جودة الحياة وقيمة عقارية مستدامة.",
     "key_numbers": [],
-    "typologies_fr": "F4, Duplex",
-    "typologies_ar": "F4, دوبلكس",
+    "typologies_fr": "Duplex",
+    "typologies_ar": "دوبلكس",
     "services": [
       {
         "icon": "shield",
@@ -3117,14 +3117,11 @@
         {
           "name_fr": "F4",
           "name_ar": "F4",
-          "count_fr": "6",
-          "count_ar": "6",
+          "count_fr": "0",
+          "count_ar": "0",
           "detail_text_fr": "",
           "detail_text_ar": "",
-          "detail_images": [
-            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/olivia/dispo/0/1793710723911-whatsapp-image-2026-10-19-at-3.47.19-pm-2-ZeFyItbkS5yDxam34xzdCjdwpsUUYF.jpg",
-            "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/olivia/dispo/0/1793710734864-whatsapp-image-2026-10-19-at-3.47.18-pm-bdzss8U3WyYOcWuk4TLwZjHlQedFZx.jpg"
-          ]
+          "detail_images": []
         },
         {
           "name_fr": "Duplex : F5",
@@ -3269,8 +3266,8 @@
       }
     ],
     "progress_percent": 0,
-    "availability_fr": "8 appartements disponibles",
-    "availability_ar": "8 شقق متاحة",
+    "availability_fr": "2 appartements disponibles",
+    "availability_ar": "2 شقق متاحة",
     "avail_open": true,
     "delivered_year": null,
     "cover": "https://ayybkdted2frwzq1.public.blob.vercel-storage.com/hamadat/residences/olivia/1793709516608-elegante-facade-haussmannienne-au-soleil-8UGzBUBlpRwTKZWveaMbWb75KYnOnh.jpg"
